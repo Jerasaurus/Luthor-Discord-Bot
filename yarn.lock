@@ -1596,9 +1596,9 @@ ts-mixer@^6.0.4:
   version "6.0.4"
   resolved "https://registry.yarnpkg.com/ts-mixer/-/ts-mixer-6.0.4.tgz#1da39ceabc09d947a82140d9f09db0f84919ca28"
 
-tsc-alias@^1.9.10:
-  version "1.9.10"
-  resolved "https://registry.yarnpkg.com/tsc-alias/-/tsc-alias-1.9.10.tgz#e2bedb8e2421b20bc2505eef19d9208faefc4337"
+tsc-alias@^1.9.12:
+  version "1.9.12"
+  resolved "https://registry.yarnpkg.com/tsc-alias/-/tsc-alias-1.9.12.tgz#d2d94bcd8abc8f08ccc936da1b3a749f6d391438"
   dependencies:
     chokidar "^3.5.3"
     commander "^9.0.0"
