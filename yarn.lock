@@ -698,9 +698,9 @@ dir-glob@^3.0.1:
   dependencies:
     path-type "^4.0.0"
 
-discord-api-types@^0.38.1, discord-api-types@^0.38.33, discord-api-types@^0.38.50, discord-api-types@^0.38.60:
-  version "0.38.60"
-  resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.38.60.tgz#df5ede47975b3c0c1c3d2551dbcc8786423f7b7b"
+discord-api-types@^0.38.1, discord-api-types@^0.38.33, discord-api-types@^0.38.50, discord-api-types@^0.38.64:
+  version "0.38.64"
+  resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.38.64.tgz#c4688a66be8d060b69c86219eb715c4fe6b858c7"
 
 discord.js@^14.28.1:
   version "14.28.1"
