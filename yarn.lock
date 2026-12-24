@@ -310,14 +310,14 @@
     natural-compare "^1.4.0"
     ts-api-utils "^2.5.0"
 
-"@typescript-eslint/parser@^8.76.0":
-  version "8.76.0"
-  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.76.0.tgz#a4f0caf854c169eb84229986c6d6e9d9d2d93b7c"
+"@typescript-eslint/parser@^8.77.0":
+  version "8.77.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/parser/-/parser-8.77.0.tgz#f555063d2dec92eca2b394bb12440150188801dc"
   dependencies:
-    "@typescript-eslint/scope-manager" "8.76.0"
-    "@typescript-eslint/types" "8.76.0"
-    "@typescript-eslint/typescript-estree" "8.76.0"
-    "@typescript-eslint/visitor-keys" "8.76.0"
+    "@typescript-eslint/scope-manager" "8.77.0"
+    "@typescript-eslint/types" "8.77.0"
+    "@typescript-eslint/typescript-estree" "8.77.0"
+    "@typescript-eslint/visitor-keys" "8.77.0"
     debug "^4.4.3"
 
 "@typescript-eslint/project-service@8.76.0":
@@ -328,6 +328,14 @@
     "@typescript-eslint/types" "^8.76.0"
     debug "^4.4.3"
 
+"@typescript-eslint/project-service@8.77.0":
+  version "8.77.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/project-service/-/project-service-8.77.0.tgz#51ebf05be673e8dee05708d0ff3914b0fc05615c"
+  dependencies:
+    "@typescript-eslint/tsconfig-utils" "^8.77.0"
+    "@typescript-eslint/types" "^8.77.0"
+    debug "^4.4.3"
+
 "@typescript-eslint/scope-manager@8.76.0":
   version "8.76.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.76.0.tgz#71e9acd48ef97c39ff410126233ba95a274c0feb"
@@ -335,11 +343,18 @@
     "@typescript-eslint/types" "8.76.0"
     "@typescript-eslint/visitor-keys" "8.76.0"
 
+"@typescript-eslint/scope-manager@8.77.0":
+  version "8.77.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/scope-manager/-/scope-manager-8.77.0.tgz#28362140d9f7d248cd33ca5f4f87c4a7f256e4b4"
+  dependencies:
+    "@typescript-eslint/types" "8.77.0"
+    "@typescript-eslint/visitor-keys" "8.77.0"
+
 "@typescript-eslint/tsconfig-utils@8.76.0":
   version "8.76.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.76.0.tgz#a45114b42d6a01bc97083abdd0f22120e0cee11c"
 
-"@typescript-eslint/tsconfig-utils@^8.76.0":
+"@typescript-eslint/tsconfig-utils@8.77.0", "@typescript-eslint/tsconfig-utils@^8.76.0", "@typescript-eslint/tsconfig-utils@^8.77.0":
   version "8.77.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.77.0.tgz#e46e4a476989018747a0e352ee1c0948a074b661"
 
@@ -357,7 +372,7 @@
   version "8.76.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.76.0.tgz#36d520c0bc722bd506ead95fee46f5a7876cf502"
 
-"@typescript-eslint/types@^8.76.0":
+"@typescript-eslint/types@8.77.0", "@typescript-eslint/types@^8.76.0", "@typescript-eslint/types@^8.77.0":
   version "8.77.0"
   resolved "https://registry.yarnpkg.com/@typescript-eslint/types/-/types-8.77.0.tgz#41dc6db9c9f4c6b914c6bcd6535efe85e6ee5ef6"
 
@@ -369,6 +384,20 @@
     "@typescript-eslint/tsconfig-utils" "8.76.0"
     "@typescript-eslint/types" "8.76.0"
     "@typescript-eslint/visitor-keys" "8.76.0"
+    debug "^4.4.3"
+    minimatch "^11.0.1"
+    semver "^7.7.3"
+    tinyglobby "^0.2.15"
+    ts-api-utils "^2.5.0"
+
+"@typescript-eslint/typescript-estree@8.77.0":
+  version "8.77.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/typescript-estree/-/typescript-estree-8.77.0.tgz#d8e29fd192750de52a704687e780f34f591fb555"
+  dependencies:
+    "@typescript-eslint/project-service" "8.77.0"
+    "@typescript-eslint/tsconfig-utils" "8.77.0"
+    "@typescript-eslint/types" "8.77.0"
+    "@typescript-eslint/visitor-keys" "8.77.0"
     debug "^4.4.3"
     minimatch "^11.0.1"
     semver "^7.7.3"
@@ -389,6 +418,13 @@
   resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.76.0.tgz#17a9d43aed71d2775309fbacc50e679701e8e801"
   dependencies:
     "@typescript-eslint/types" "8.76.0"
+    eslint-visitor-keys "^5.0.0"
+
+"@typescript-eslint/visitor-keys@8.77.0":
+  version "8.77.0"
+  resolved "https://registry.yarnpkg.com/@typescript-eslint/visitor-keys/-/visitor-keys-8.77.0.tgz#7d1d9dfdb0e480816eda102e2819c9898ba8a744"
+  dependencies:
+    "@typescript-eslint/types" "8.77.0"
     eslint-visitor-keys "^5.0.0"
 
 "@typescript/typescript-aix-ppc64@7.1.2":
