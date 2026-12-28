@@ -22,14 +22,14 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@discordjs/builders@^1.15.0":
-  version "1.15.0"
-  resolved "https://registry.yarnpkg.com/@discordjs/builders/-/builders-1.15.0.tgz#77f4e89cf3062d032bb806f9c830650f316800e5"
+"@discordjs/builders@^1.16.0":
+  version "1.16.0"
+  resolved "https://registry.yarnpkg.com/@discordjs/builders/-/builders-1.16.0.tgz#32d8f4110fbbc10ec656c58fbc8afc0c31fa3975"
   dependencies:
     "@discordjs/formatters" "^0.6.2"
     "@discordjs/util" "^1.2.0"
     "@sapphire/shapeshift" "^4.0.0"
-    discord-api-types "^0.38.50"
+    discord-api-types "^0.38.64"
     fast-deep-equal "^3.1.3"
     ts-mixer "^6.0.4"
     tslib "^2.6.3"
@@ -646,22 +646,22 @@ dir-glob@^3.0.1:
   dependencies:
     path-type "^4.0.0"
 
-discord-api-types@^0.38.1, discord-api-types@^0.38.33, discord-api-types@^0.38.50, discord-api-types@^0.38.65:
+discord-api-types@^0.38.1, discord-api-types@^0.38.33, discord-api-types@^0.38.50, discord-api-types@^0.38.64, discord-api-types@^0.38.65:
   version "0.38.65"
   resolved "https://registry.yarnpkg.com/discord-api-types/-/discord-api-types-0.38.65.tgz#1d91681547aeaa0a44ae4a06ead3e33a5970149b"
 
-discord.js@^14.28.1:
-  version "14.28.1"
-  resolved "https://registry.yarnpkg.com/discord.js/-/discord.js-14.28.1.tgz#1b165c8854c7798d903201b92045905f6fc04b9a"
+discord.js@^14.29.0:
+  version "14.29.0"
+  resolved "https://registry.yarnpkg.com/discord.js/-/discord.js-14.29.0.tgz#32b0700bd5f976f18f3c3e422bf7274dc11cf7bf"
   dependencies:
-    "@discordjs/builders" "^1.15.0"
+    "@discordjs/builders" "^1.16.0"
     "@discordjs/collection" "1.5.3"
     "@discordjs/formatters" "^0.6.2"
     "@discordjs/rest" "^2.6.3"
     "@discordjs/util" "^1.2.0"
     "@discordjs/ws" "^1.2.3"
     "@sapphire/snowflake" "3.5.5"
-    discord-api-types "^0.38.50"
+    discord-api-types "^0.38.64"
     fast-deep-equal "3.1.3"
     lodash.snakecase "4.1.1"
     magic-bytes.js "^1.13.0"
